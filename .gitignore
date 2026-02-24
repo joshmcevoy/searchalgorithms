@@ -1,0 +1,86 @@
+############################
+# Build outputs
+############################
+bin/
+obj/
+artifacts/
+TestResults/
+
+############################
+# Visual Studio
+############################
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+############################
+# Rider / VSCode
+############################
+.idea/
+.vscode/
+
+############################
+# NuGet
+############################
+packages/
+*.nupkg
+*.snupkg
+
+############################
+# Logs / temp
+############################
+*.log
+*.tmp
+*.cache
+
+############################
+# OS
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# Debug / symbols
+############################
+*.pdb
+*.pidb
+
+############################
+# Publish / packaging
+############################
+AppPackages/
+BundleArtifacts/
+*.appx
+*.appxbundle
+*.msix
+*.msixbundle
+
+############################
+# Coverage / test artifacts
+############################
+*.trx
+*.coverage*
+coverage/
+
+############################
+# Secrets / local config
+############################
+appsettings.Development.json
+secrets.json
+*.pfx
+*.snk
+
+############################
+# Generated files
+############################
+Generated/
+*.g.cs
+*.designer.cs
+
+############################
+# Local databases
+############################
+*.mdf
+*.ldf
